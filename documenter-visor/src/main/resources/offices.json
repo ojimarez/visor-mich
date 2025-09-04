@@ -1,0 +1,536 @@
+{
+    "TB_RESULTADO": [
+        {
+            "IDENTIFICADOR": "011",
+            "DESCRIPCION": "Acueducto"
+        },
+        {
+            "IDENTIFICADOR": "012",
+            "DESCRIPCION": "Capuchinas"
+        },
+        {
+            "IDENTIFICADOR": "013",
+            "DESCRIPCION": "AMDA"
+        },
+        {
+            "IDENTIFICADOR": "014",
+            "DESCRIPCION": "Centro de Convenciones"
+        },
+        {
+            "IDENTIFICADOR": "015",
+            "DESCRIPCION": "Macromódulo"
+        },
+        {
+            "IDENTIFICADOR": "016",
+            "DESCRIPCION": "Lázaro Cardenas"
+        },
+        {
+            "IDENTIFICADOR": "017",
+            "DESCRIPCION": "Cocotra"
+        },
+        {
+            "IDENTIFICADOR": "018",
+            "DESCRIPCION": "Tránsito"
+        },
+        {
+            "IDENTIFICADOR": "019",
+            "DESCRIPCION": "Central"
+        },
+        {
+            "IDENTIFICADOR": "01A",
+            "DESCRIPCION": "Registro Público de la Propiedad"
+        },
+        {
+            "IDENTIFICADOR": "01B",
+            "DESCRIPCION": "Benito Juárez"
+        },
+        {
+            "IDENTIFICADOR": "01C",
+            "DESCRIPCION": "Registro Civil I"
+        },
+        {
+            "IDENTIFICADOR": "01D",
+            "DESCRIPCION": "Registro Civil II"
+        },
+        {
+            "IDENTIFICADOR": "01E",
+            "DESCRIPCION": "Registro Civil III"
+        },
+        {
+            "IDENTIFICADOR": "01F",
+            "DESCRIPCION": "Archivo General"
+        },
+        {
+            "IDENTIFICADOR": "01G",
+            "DESCRIPCION": "Tribunales"
+        },
+        {
+            "IDENTIFICADOR": "01H",
+            "DESCRIPCION": "Archivo de Notarias"
+        },
+        {
+            "IDENTIFICADOR": "01I",
+            "DESCRIPCION": "Módulo Movil de Licencias"
+        },
+        {
+            "IDENTIFICADOR": "01J",
+            "DESCRIPCION": "Acuitzio"
+        },
+        {
+            "IDENTIFICADOR": "01K",
+            "DESCRIPCION": "Copandaro"
+        },
+        {
+            "IDENTIFICADOR": "01L",
+            "DESCRIPCION": "Cuitzeo"
+        },
+        {
+            "IDENTIFICADOR": "01M",
+            "DESCRIPCION": "Charo"
+        },
+        {
+            "IDENTIFICADOR": "01N",
+            "DESCRIPCION": "Chucándiro"
+        },
+        {
+            "IDENTIFICADOR": "01O",
+            "DESCRIPCION": "Huandacareo"
+        },
+        {
+            "IDENTIFICADOR": "01P",
+            "DESCRIPCION": "Madero"
+        },
+        {
+            "IDENTIFICADOR": "01Q",
+            "DESCRIPCION": "Santa Ana Maya"
+        },
+        {
+            "IDENTIFICADOR": "01R",
+            "DESCRIPCION": "Tarímbaro"
+        },
+        {
+            "IDENTIFICADOR": "01S",
+            "DESCRIPCION": "Tzitzio"
+        },
+        {
+            "IDENTIFICADOR": "01T",
+            "DESCRIPCION": "Módulo Móvil Temporal"
+        },
+        {
+            "IDENTIFICADOR": "021",
+            "DESCRIPCION": "Zinapécuaro"
+        },
+        {
+            "IDENTIFICADOR": "022",
+            "DESCRIPCION": "Álvaro Obregón"
+        },
+        {
+            "IDENTIFICADOR": "023",
+            "DESCRIPCION": "Indaparapeo"
+        },
+        {
+            "IDENTIFICADOR": "024",
+            "DESCRIPCION": "Queréndaro"
+        },
+        {
+            "IDENTIFICADOR": "031",
+            "DESCRIPCION": "Ciudad Hidalgo"
+        },
+        {
+            "IDENTIFICADOR": "032",
+            "DESCRIPCION": "Irimbo"
+        },
+        {
+            "IDENTIFICADOR": "041",
+            "DESCRIPCION": "Maravatío"
+        },
+        {
+            "IDENTIFICADOR": "042",
+            "DESCRIPCION": "Áporo"
+        },
+        {
+            "IDENTIFICADOR": "043",
+            "DESCRIPCION": "Contepec"
+        },
+        {
+            "IDENTIFICADOR": "044",
+            "DESCRIPCION": "Epitacio Huerta"
+        },
+        {
+            "IDENTIFICADOR": "045",
+            "DESCRIPCION": "Senguio"
+        },
+        {
+            "IDENTIFICADOR": "046",
+            "DESCRIPCION": "Tlalpujahua"
+        },
+        {
+            "IDENTIFICADOR": "051",
+            "DESCRIPCION": "Zitacuaro"
+        },
+        {
+            "IDENTIFICADOR": "052",
+            "DESCRIPCION": "Angangueo"
+        },
+        {
+            "IDENTIFICADOR": "053",
+            "DESCRIPCION": "Juárez"
+        },
+        {
+            "IDENTIFICADOR": "054",
+            "DESCRIPCION": "Jungapeo"
+        },
+        {
+            "IDENTIFICADOR": "055",
+            "DESCRIPCION": "Ocampo"
+        },
+        {
+            "IDENTIFICADOR": "056",
+            "DESCRIPCION": "Tuxpan"
+        },
+        {
+            "IDENTIFICADOR": "057",
+            "DESCRIPCION": "Tuzantla"
+        },
+        {
+            "IDENTIFICADOR": "058",
+            "DESCRIPCION": "Susupuato"
+        },
+        {
+            "IDENTIFICADOR": "061",
+            "DESCRIPCION": "Huetamo"
+        },
+        {
+            "IDENTIFICADOR": "062",
+            "DESCRIPCION": "Carácuaro"
+        },
+        {
+            "IDENTIFICADOR": "063",
+            "DESCRIPCION": "Nocupétaro"
+        },
+        {
+            "IDENTIFICADOR": "064",
+            "DESCRIPCION": "San Lucas"
+        },
+        {
+            "IDENTIFICADOR": "065",
+            "DESCRIPCION": "Tiquicheo de N. Romero"
+        },
+        {
+            "IDENTIFICADOR": "071",
+            "DESCRIPCION": "Tacámbaro"
+        },
+        {
+            "IDENTIFICADOR": "072",
+            "DESCRIPCION": "Turicato"
+        },
+        {
+            "IDENTIFICADOR": "081",
+            "DESCRIPCION": "Ario de Rosales"
+        },
+        {
+            "IDENTIFICADOR": "082",
+            "DESCRIPCION": "Churumuco"
+        },
+        {
+            "IDENTIFICADOR": "083",
+            "DESCRIPCION": "La Huacana"
+        },
+        {
+            "IDENTIFICADOR": "084",
+            "DESCRIPCION": "Nuevo Hurecho"
+        },
+        {
+            "IDENTIFICADOR": "091",
+            "DESCRIPCION": "Arteaga"
+        },
+        {
+            "IDENTIFICADOR": "092",
+            "DESCRIPCION": "Tumbiscatio"
+        },
+        {
+            "IDENTIFICADOR": 101,
+            "DESCRIPCION": "Patzcuaro"
+        },
+        {
+            "IDENTIFICADOR": 102,
+            "DESCRIPCION": "Erongaricuaro"
+        },
+        {
+            "IDENTIFICADOR": 103,
+            "DESCRIPCION": "Huiramba"
+        },
+        {
+            "IDENTIFICADOR": 104,
+            "DESCRIPCION": "Lagunillas"
+        },
+        {
+            "IDENTIFICADOR": 105,
+            "DESCRIPCION": "Quiroga"
+        },
+        {
+            "IDENTIFICADOR": 106,
+            "DESCRIPCION": "Salvador Escalante"
+        },
+        {
+            "IDENTIFICADOR": 107,
+            "DESCRIPCION": "Tzintzuntzan"
+        },
+        {
+            "IDENTIFICADOR": 111,
+            "DESCRIPCION": "Zacapu"
+        },
+        {
+            "IDENTIFICADOR": 112,
+            "DESCRIPCION": "Coeneo"
+        },
+        {
+            "IDENTIFICADOR": 113,
+            "DESCRIPCION": "Huaniqueo"
+        },
+        {
+            "IDENTIFICADOR": 114,
+            "DESCRIPCION": "Panindícuaro"
+        },
+        {
+            "IDENTIFICADOR": 115,
+            "DESCRIPCION": "Jiménez"
+        },
+        {
+            "IDENTIFICADOR": 121,
+            "DESCRIPCION": "Uruapan"
+        },
+        {
+            "IDENTIFICADOR": 122,
+            "DESCRIPCION": "Charapan"
+        },
+        {
+            "IDENTIFICADOR": 123,
+            "DESCRIPCION": "Cherán"
+        },
+        {
+            "IDENTIFICADOR": 124,
+            "DESCRIPCION": "Gabriel Zamora"
+        },
+        {
+            "IDENTIFICADOR": 125,
+            "DESCRIPCION": "Nuevo Parangaricutiro"
+        },
+        {
+            "IDENTIFICADOR": 126,
+            "DESCRIPCION": "Nahuatzen"
+        },
+        {
+            "IDENTIFICADOR": 127,
+            "DESCRIPCION": "Paracho"
+        },
+        {
+            "IDENTIFICADOR": 128,
+            "DESCRIPCION": "Tancítaro"
+        },
+        {
+            "IDENTIFICADOR": 129,
+            "DESCRIPCION": "Taretan"
+        },
+        {
+            "IDENTIFICADOR": "12A",
+            "DESCRIPCION": "Tingambato"
+        },
+        {
+            "IDENTIFICADOR": "12B",
+            "DESCRIPCION": "Ziracuaretiro"
+        },
+        {
+            "IDENTIFICADOR": 131,
+            "DESCRIPCION": "Los Reyes"
+        },
+        {
+            "IDENTIFICADOR": 132,
+            "DESCRIPCION": "Cotija"
+        },
+        {
+            "IDENTIFICADOR": 133,
+            "DESCRIPCION": "Peribán"
+        },
+        {
+            "IDENTIFICADOR": 134,
+            "DESCRIPCION": "Tingüindín"
+        },
+        {
+            "IDENTIFICADOR": 135,
+            "DESCRIPCION": "Tocumbo"
+        },
+        {
+            "IDENTIFICADOR": 141,
+            "DESCRIPCION": "Apatzingán"
+        },
+        {
+            "IDENTIFICADOR": 142,
+            "DESCRIPCION": "Aguililla"
+        },
+        {
+            "IDENTIFICADOR": 143,
+            "DESCRIPCION": "Buenavista"
+        },
+        {
+            "IDENTIFICADOR": 144,
+            "DESCRIPCION": "Múgica"
+        },
+        {
+            "IDENTIFICADOR": 145,
+            "DESCRIPCION": "Parácuaro"
+        },
+        {
+            "IDENTIFICADOR": 146,
+            "DESCRIPCION": "Tepalcatepec"
+        },
+        {
+            "IDENTIFICADOR": 151,
+            "DESCRIPCION": "Coalcomán"
+        },
+        {
+            "IDENTIFICADOR": 152,
+            "DESCRIPCION": "Chinicuila"
+        },
+        {
+            "IDENTIFICADOR": 161,
+            "DESCRIPCION": "Jiquilpan"
+        },
+        {
+            "IDENTIFICADOR": 162,
+            "DESCRIPCION": "Chavinda"
+        },
+        {
+            "IDENTIFICADOR": 163,
+            "DESCRIPCION": "Marcos Castellanos"
+        },
+        {
+            "IDENTIFICADOR": 164,
+            "DESCRIPCION": "Villamar"
+        },
+        {
+            "IDENTIFICADOR": 171,
+            "DESCRIPCION": "Zamora"
+        },
+        {
+            "IDENTIFICADOR": 172,
+            "DESCRIPCION": "Chilchota"
+        },
+        {
+            "IDENTIFICADOR": 173,
+            "DESCRIPCION": "Ecuandureo"
+        },
+        {
+            "IDENTIFICADOR": 174,
+            "DESCRIPCION": "lxtlán"
+        },
+        {
+            "IDENTIFICADOR": 175,
+            "DESCRIPCION": "Jacona"
+        },
+        {
+            "IDENTIFICADOR": 176,
+            "DESCRIPCION": "Purépero"
+        },
+        {
+            "IDENTIFICADOR": 177,
+            "DESCRIPCION": "Tangamandapio"
+        },
+        {
+            "IDENTIFICADOR": 178,
+            "DESCRIPCION": "Tangancicuaro"
+        },
+        {
+            "IDENTIFICADOR": 181,
+            "DESCRIPCION": "La Piedad"
+        },
+        {
+            "IDENTIFICADOR": 182,
+            "DESCRIPCION": "Churintzio"
+        },
+        {
+            "IDENTIFICADOR": 183,
+            "DESCRIPCION": "Numaran"
+        },
+        {
+            "IDENTIFICADOR": 184,
+            "DESCRIPCION": "Penjamillo"
+        },
+        {
+            "IDENTIFICADOR": 185,
+            "DESCRIPCION": "Tlazazalca"
+        },
+        {
+            "IDENTIFICADOR": 186,
+            "DESCRIPCION": "Zinaparo"
+        },
+        {
+            "IDENTIFICADOR": 191,
+            "DESCRIPCION": "Puruándiro"
+        },
+        {
+            "IDENTIFICADOR": 192,
+            "DESCRIPCION": "Angamacutiro"
+        },
+        {
+            "IDENTIFICADOR": 193,
+            "DESCRIPCION": "José Sixto Verduzco"
+        },
+        {
+            "IDENTIFICADOR": 194,
+            "DESCRIPCION": "Morelos"
+        },
+        {
+            "IDENTIFICADOR": 201,
+            "DESCRIPCION": "Tanhuato"
+        },
+        {
+            "IDENTIFICADOR": 202,
+            "DESCRIPCION": "Briseñas"
+        },
+        {
+            "IDENTIFICADOR": 203,
+            "DESCRIPCION": "Vista Hermosa"
+        },
+        {
+            "IDENTIFICADOR": 204,
+            "DESCRIPCION": "Yurécuaro"
+        },
+        {
+            "IDENTIFICADOR": 211,
+            "DESCRIPCION": "Sahuayo"
+        },
+        {
+            "IDENTIFICADOR": 212,
+            "DESCRIPCION": "Cojumatlan De Regules"
+        },
+        {
+            "IDENTIFICADOR": 213,
+            "DESCRIPCION": "Pajacuaran"
+        },
+        {
+            "IDENTIFICADOR": 214,
+            "DESCRIPCION": "Venustiano Carranza"
+        },
+        {
+            "IDENTIFICADOR": 221,
+            "DESCRIPCION": "Coahuayana"
+        },
+        {
+            "IDENTIFICADOR": 222,
+            "DESCRIPCION": "Aquila"
+        },
+        {
+            "IDENTIFICADOR": 231,
+            "DESCRIPCION": "Lázaro Cárdenas"
+        },
+        {
+            "IDENTIFICADOR": "OFV",
+            "DESCRIPCION": "Fondos y valores"
+        },
+        {
+            "IDENTIFICADOR": "VUM",
+            "DESCRIPCION": "Ventanilla unica DGGD"
+        }
+    ]
+}
